@@ -1,0 +1,55 @@
+{
+  "timestamp": "2025-09-30T10:02:15.658115",
+  "image_urls": [
+    "https://api.dev.eus.azure.worlds.io/asset/6pVNkF0dDeDXCXAsi1OZmkw2gYE-xH90/214b122b-1d2b-475e-bf9e-08d710599a4a-1759163284138.jpg",
+    "https://api.dev.eus.azure.worlds.io/asset/IRogz2BiXQiS3OkWgI7ToVIvQ3VFNhY7/cf9d94c0-3f61-49c1-839a-84a0f392766b-1759044490722.jpg",
+    "https://api.dev.eus.azure.worlds.io/asset/NqKXkA8Hvike7zjztz5jrdojM9tJMajk/de5a4669-fe95-4ade-a4c1-3d76d1e3c4a9-1758986893917.jpg",
+    "https://api.dev.eus.azure.worlds.io/asset/mti8HCosx7ipiJamtjN0PLn_xkZW1T1X/a6fab10b-0848-4d67-b6c6-ecd3c925ece8-1759073289350.jpg",
+    "https://api.dev.eus.azure.worlds.io/asset/vJVuwk9Y61FsQbQ5Y19b0Qz0TpJYQBkW/6c6eaab6-638a-4211-867f-d28e4485c246-1758880317445.jpg",
+    "https://api.dev.eus.azure.worlds.io/asset/15GwWqWdZu9lsLLcE-MuoL-mnsEtNbfF/34bf507d-48d2-4602-be72-1ab0163b920f-1758676126675.jpg",
+    "https://api.dev.eus.azure.worlds.io/asset/12X2NxicAccbAMvRjRuasLGVPk0SzdK6/de2e37ce-f4f5-4bcb-9692-cf042ab2fc17-1758719402296.jpg"
+  ],
+  "focus_prompt": "walking person",
+  "models": {
+    "gemma_27b_h100": {
+      "response": "```json\n{\n  \"pedestrian_count\": 2,\n  \"pedestrian_characteristics\": {\n    \"size\": \"Small, appearing as a relatively small figure in the overall scene.\",\n    \"color\": \"Dark colored clothing, difficult to discern specific shades due to distance and resolution.\",\n    \"shape\": \"Humanoid, typical bipedal form.\",\n    \"distinctive_features\": \"No immediately discernible distinctive features due to the distance and image quality.\"\n  },\n  \"pedestrian_movement\": {\n    \"speed\": \"Appears to be walking at a moderate pace.\",\n    \"direction\": \"Moving from left to right across the frame in all images.\",\n    \"interaction\": \"Walking along the edge of the road/grass area, seemingly unaffected by surrounding elements.\",\n    \"pattern\": \"Linear, consistent path from left to right.\"\n  },\n  \"pedestrian_location\": {\n    \"position\": \"Primarily located in the mid-ground to far-ground of the images, along the right side of the frame.\",\n    \"relationship\": \"Positioned near the edge of the road and grassy area.\",\n    \"orientation\": \"Facing generally towards the right of the frame.\"\n  },\n  \"pedestrian_variations\": {\n    \"instance_differences\": \"The first pedestrian appears in the first 5 images, while the second pedestrian appears in the last two images. The first pedestrian is slightly further away than the second.\",\n    \"grouping\": \"Appears as individual pedestrians, not in groups.\"\n  },\n  \"contextual_details\": {\n    \"environment\": \"The pedestrian is walking in an outdoor, suburban environment with trees, buildings, and a road.\",\n    \"temporal_changes\": \"The pedestrian's position changes across the images, indicating movement over time.\"\n  }\n}\n```",
+      "processing_time": 10.088189840316772,
+      "error": null,
+      "hardware": "H100",
+      "model_name": "gemma3-27b-it",
+      "base_url": "http://162.243.231.235:8000/v1/"
+    },
+    "gemma_27b_amd": {
+      "response": "```json\n{\n  \"pedestrian_count\": 1,\n  \"pedestrian_characteristics\": {\n    \"size\": \"Appears small relative to the overall scene, suggesting distance.\",\n    \"color\": \"Dark clothing, likely black or dark blue, making detailed color assessment difficult.\",\n    \"shape\": \"Humanoid form, typical bipedal shape.\",\n    \"distinctive_features\": \"No immediately discernible distinctive features due to distance and resolution.\"\n  },\n  \"pedestrian_movement\": {\n    \"speed\": \"Appears to be walking at a moderate pace.\",\n    \"direction\": \"Moving from right to left across the frame, along the edge of the road.\",\n    \"interaction\": \"Walking along the side of the road, seemingly unaffected by surrounding elements.\",\n    \"pattern\": \"Linear, consistent path along the road.\"\n  },\n  \"pedestrian_location\": {\n    \"position\": \"Located in the mid-ground to far-ground of the images, along the right side of the road.\",\n    \"relationship\": \"Positioned near the edge of the road, separated from the trees and buildings.\",\n    \"orientation\": \"Facing generally leftward, walking away from the camera.\"\n  },\n  \"pedestrian_variations\": {\n    \"consistency\": \"The pedestrian maintains a consistent appearance and movement pattern throughout the sequence of images.\",\n    \"changes\": \"The pedestrian's position changes as they walk across the frame, but their overall characteristics remain the same.\"\n  },\n  \"contextual_details\": {\n    \"environment\": \"The pedestrian is walking in an outdoor environment, alongside a road with trees and buildings in the background.\",\n    \"time_of_day\": \"Appears to be daytime, based on the lighting conditions.\",\n    \"weather\": \"Overcast or cloudy weather, indicated by the muted colors and lack of strong shadows.\"\n  }\n}\n```",
+      "processing_time": 16.573853254318237,
+      "error": null,
+      "hardware": "AMD",
+      "model_name": "google/gemma-3-27b-it",
+      "base_url": "http://129.212.176.156:8000/v1/"
+    }
+  },
+  "analysis": {
+    "metrics": {
+      "gemma_27b_h100": {
+        "length": 1644,
+        "words": 212,
+        "detail_coverage": 7,
+        "quality_indicators": 2,
+        "uncertainty_markers": 1,
+        "prompt_relevance": 1,
+        "quality_score": 16
+      },
+      "gemma_27b_amd": {
+        "length": 1730,
+        "words": 222,
+        "detail_coverage": 8,
+        "quality_indicators": 2,
+        "uncertainty_markers": 1,
+        "prompt_relevance": 1,
+        "quality_score": 18
+      }
+    },
+    "winner": "gemma_27b_amd",
+    "focus_prompt": "walking person"
+  }
+}
